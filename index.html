@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Music Player 🎵</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://cdn.jsdelivr.net/npm/remixicon@4.7.0/fonts/remixicon.css" rel="stylesheet" />
+</head>
+
+<body>
+
+  <main>
+    <div id="main-container">
+      <div id="main-container-top">
+        <nav>
+          <div id="nav-part1">
+            <span class="n"><i class="ri-arrow-left-s-line"></i>Library</span>
+            <span class="s">Songs</span>
+            <span class="n">Sort</span>
+          </div>
+          <div id="nav-part2">
+            <div id="input-search"><i class="ri-search-line"></i><input id="input-area" type="search" placeholder="Find in Songs"><i
+                class="ri-mic-line"></i></div>
+
+          </div>
+
+        </nav>
+
+        <div id="songs-list">
+        </div>
+
+      </div>
+
+      <div id="main-container-bottom">
+
+        <div id="music-plyer-banner">
+          <img src="./images/music-player.png" alt="">
+          <img id="my-banner" src="https://c.saavncdn.com/394/Aaya-Re-Toofan-From-Chhaava-Hindi-2025-20250206131524-500x500.jpg" alt="">
+        </div>
+      
+ 
+        
+        <div class="progress-container">
+           <div class="progress-bar"></div>
+        </div>
+
+
+        <div id="icons">
+      <i class="ri-repeat-line loop"></i>
+      <i class="ri-rewind-fill backward"></i>
+      <i class="ri-play-large-fill play"></i>
+      <i class="ri-forward-end-fill forward"></i>
+        </div>
+        
+        <div id="time">
+          <span class="currentTimeText">00.00</span>
+           <i class="ri-time-line"></i>
+          <span class="totalTimeText">00.00</span>
+        </div>
+         
+
+      </div>
+    </div>
+  </main>
+
+
+
+  <script src="./script.js"></script>
+</body>
+
+</html>

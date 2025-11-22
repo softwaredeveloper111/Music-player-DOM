@@ -1,0 +1,279 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif
+}
+html , body{
+    height: 100%;
+    width: 100%;
+}
+
+html{
+    overflow-x: hidden;
+    overflow-y: auto;
+}
+
+
+
+main{
+    min-height: 100%;
+    width: 100%;
+    background: linear-gradient(to bottom right,#446670,#4B6C65);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+
+#main-container{
+  width: 375px;
+  height: 900px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  
+  
+}
+
+
+#main-container-top{
+    overflow-y: auto;
+    height: 60%;
+    width: 100%;
+    background-color:white ;
+     border-radius: 20px;
+     overflow-x: hidden;
+     
+    }
+
+    #main-container-top::-webkit-scrollbar{
+        display: none;
+     }
+
+    
+    nav{
+        background-color: #dadada;
+    }
+    
+    
+    #main-container-top #nav-part1{
+    padding: 20px  20px;
+    display: flex;
+    width: 100%;
+    align-items: center;
+    justify-content: space-between;
+    font-size: 1.2rem;
+}
+
+.s{
+    font-size: 1.4rem;
+    font-weight: 700;
+}
+
+.n{
+    color: red;
+    font-weight: 600;
+    font-size: 1.2rem;
+    
+}
+.n>i{
+    font-size: 1.6rem;
+    font-weight: 100;
+}
+
+
+
+#nav-part2{
+ padding: 5px  20px;
+  
+}
+
+#input-search{
+    width: 100%;
+    background-color: #E7E7E8;
+    border-radius: 13px;
+    padding: 7px 10px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+#input-search>i{
+    font-size: 1.1rem;
+}
+#input-search>input{
+    flex-grow: 1;
+    background-color:#E7E7E8 ;
+    border: none;
+    outline: none;
+    font-size: 1.1rem;
+}
+
+#songs-list{
+    margin-top: 10px;
+    padding: 1px 20px;
+
+}
+
+.song{
+    margin-bottom: 9px;
+    display: flex;
+    gap: 20px;
+    border-bottom: 1px solid  #dadada;
+    cursor: pointer;
+    transition: background-color ease 0.4s;
+}
+
+.song:hover{
+    background-color: whitesmoke;
+}
+
+
+.song>img{
+  height: 60px;
+  width: 60px;
+  object-fit: cover;
+  object-position: center;
+  border-radius: 10px;
+}
+
+.song>#content-details{
+    padding: 3px 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+#main-container-bottom{
+    position: relative;
+    height: 40%;
+    width: 100%;
+    background-color:#dadada;
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+
+#music-plyer-banner{
+    height: 250px;
+    width: 250px;
+    position: relative;
+    /* background-color: red; */
+}
+
+#music-plyer-banner>img:nth-child(1){
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+    object-position: center;
+}
+
+#my-banner{
+    position: absolute;
+    height: 80px;
+    width: 80px;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 50%;
+    left: 34%;
+    top: 34%;
+    transform-origin: center center;
+    animation: rotate 3s linear infinite;
+    animation-play-state: paused; 
+    /* pointer-events: ; */
+    
+}
+
+#icons{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+}
+
+#icons>i{
+    font-size: 1.5rem;
+    cursor: pointer;
+}
+
+#icons>i:active{
+    scale: 0.8;
+}
+
+
+
+
+
+
+
+
+
+@keyframes rotate {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+
+
+
+
+/* progress bar song css  */
+
+
+.progress-container {
+  width: 80%;
+  height: 9px;
+  background: #F1F3E0;
+  border-radius: 5px;
+  overflow: hidden;
+  cursor: pointer;
+  margin-bottom: 20px;
+}
+
+.progress-bar {
+  height: 100%;
+  width: 0%;
+  background: #ff4d4d;
+  transition: width 0.1s linear;
+}
+
+
+
+#time{
+    position: absolute;
+    right: 40px;
+    bottom: 90px;
+}
+
+
+#time>span{
+    font-size: 1.2rem;
+    font-weight: 600;
+}
+
+#time>span:nth-child(1){
+    color: #837b7b;
+}
